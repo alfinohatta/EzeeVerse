@@ -1,11 +1,11 @@
 import { Card, CardContent } from "@/components/ui/card";
-import { Bitcoin, Ethereum, CircleDollarSign } from 'lucide-react';
+import { BitcoinIcon, EthereumIcon, TetherIcon } from '@/components/icons';
 
 
 const supportedCurrencies = [
-  { name: "Bitcoin", ticker: "BTC", Icon: Bitcoin },
-  { name: "Ethereum", ticker: "ETH", Icon: Ethereum },
-  { name: "Tether", ticker: "USDT", Icon: CircleDollarSign },
+  { name: "Bitcoin", ticker: "BTC", Icon: BitcoinIcon },
+  { name: "Ethereum", ticker: "ETH", Icon: EthereumIcon },
+  { name: "Tether", ticker: "USDT", Icon: TetherIcon },
 ];
 
 export default function CollectionsSection() {
