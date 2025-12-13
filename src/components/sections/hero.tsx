@@ -8,17 +8,17 @@ export default function HeroSection() {
       <div className="container">
         <div className="text-center max-w-4xl mx-auto">
           <h1 className="text-4xl md:text-6xl font-extrabold font-headline tracking-tighter">
-            <span className="text-primary">EzeeVerse:</span> The Future of African Commerce, Unlocked.
+            <span className="text-primary">EzeeVerse:</span> Africa's Financial Operating System.
           </h1>
           <p className="mt-6 text-lg md:text-xl text-foreground/80">
-            We are building the definitive financial operating system for the next generation of African business. EzeeVerse empowers you to transcend traditional payment rails, connect with a global customer base, and manage digital assets with institutional-grade security.
+            We provide the infrastructure for the next generation of African enterprise. EzeeVerse enables you to bypass antiquated payment systems, engage a global customer base, and leverage digital assets with institutional-grade security and compliance. This is commerce, frictionless.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-4">
             <Button size="lg" asChild>
-              <a href="#contact">Become a Merchant</a>
+              <a href="#contact">Request a Demo</a>
             </Button>
             <Button size="lg" variant="outline" asChild>
-              <a href="#services">Explore Our Platform</a>
+              <a href="#services">Explore the Platform</a>
             </Button>
           </div>
         </div>
@@ -27,28 +27,28 @@ export default function HeroSection() {
           <Card className="bg-card/50 border-border/50">
             <CardHeader className="flex flex-row items-center gap-4">
                 <Zap className="h-8 w-8 text-primary" />
-                <CardTitle>Global Transactions, Local Speed</CardTitle>
+                <CardTitle>Instant, Global Payments</CardTitle>
             </CardHeader>
             <CardContent>
-                <CardDescription>Utilize the power of decentralized networks for payment processing that is magnitudes faster and more cost-effective than legacy card systems. Settle global payments in seconds, not days.</CardDescription>
+                <CardDescription>Accept payments from anywhere in the world in seconds. Our system leverages the speed of decentralized ledgers to bypass slow, expensive correspondent banking networks, radically reducing settlement times.</CardDescription>
             </CardContent>
           </Card>
           <Card className="bg-card/50 border-border/50">
             <CardHeader className="flex flex-row items-center gap-4">
                 <ShieldCheck className="h-8 w-8 text-primary" />
-                <CardTitle>Eliminate Volatility Risk</CardTitle>
+                <CardTitle>Zero Volatility, Guaranteed</CardTitle>
             </CardHeader>
             <CardContent>
-                <CardDescription>Our intelligent settlement engine protects you completely from crypto market fluctuations. Receive next-business-day payouts in ZAR, USD, or other currencies, directly to your bank account, guaranteed.</CardDescription>
+                <CardDescription>Our core innovation is the 'Volatility Shield'. We instantly convert crypto payments to your chosen fiat currency at the moment of transaction, completely insulating your business from market swings. You receive the exact amount you charge, every time.</CardDescription>
             </CardContent>
           </Card>
           <Card className="bg-card/50 border-border/50">
             <CardHeader className="flex flex-row items-center gap-4">
                 <Gem className="h-8 w-8 text-primary" />
-                <CardTitle>Access the New Economy</CardTitle>
+                <CardTitle>Unlock the Global Digital Economy</CardTitle>
             </CardHeader>
             <CardContent>
-                <CardDescription>Instantly connect with a rapidly growing, digitally-native customer demographic. By offering the payment options of the future, you position your business at the forefront of innovation and global commerce.</CardDescription>
+                <CardDescription>Seamlessly connect with a fast-growing international demographic of digitally-native consumers. By offering their preferred payment methods, you signal that your business is modern, global, and ready for the future.</CardDescription>
             </CardContent>
           </Card>
         </div>

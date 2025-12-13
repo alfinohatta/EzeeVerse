@@ -6,28 +6,28 @@ const testimonials = [
     id: "testimonial-avatar-1",
     name: "Jabu Nkosi",
     title: "Owner, The Grind Coffee Co.",
-    quote: "Adopting EzeeVerse at our Cape Town cafes was a revelation. We tap into the tourist market effortlessly. The best part? Seeing crypto sales from the day appear as ZAR in our bank account the next morning without fail. It's magic for our cash flow.",
+    quote: "Switching on EzeeVerse at our three Cape Town locations was seamless. We instantly tapped into the international tourist market. Our revenue is up 15% month-on-month, and the T+1 settlement has completely transformed our cash flow management. It just works.",
     initials: "JN",
   },
   {
     id: "testimonial-avatar-2",
     name: "Aisha Patel",
     title: "Founder, Safari Supply Online",
-    quote: "The WooCommerce plugin was a 15-minute setup. We saw our first BTC sale the same day. For our high-ticket items, the 1.5% fee is a massive saving over credit cards. It's a no-brainer for any serious e-commerce business in SA.",
+    quote: "Our average ticket size is over R15,000. The 3.5% credit card fees were crippling. With EzeeVerse, our payment processing costs are down by more than half, and we've added an extra R250,000 to our bottom line this year alone from the savings. It's a game-changer.",
     initials: "AP",
   },
   {
     id: "testimonial-avatar-3",
     name: "David van der Merwe",
     title: "CFO, TechLogix SA (Pty) Ltd",
-    quote: "The EzeeVerse team's enterprise support is in a different league. They provided a custom API for our billing system and a dedicated treasury solution for handling multi-currency settlements. They're not just a vendor; they're a true technology partner.",
+    quote: "We bill our international clients in crypto. The custom treasury solution from the EzeeVerse Enterprise team has been phenomenal. They provide us with dedicated support and a bespoke FX and settlement service that integrates directly with our ERP. They are a true strategic partner.",
     initials: "DV",
   },
   {
     id: "testimonial-avatar-4",
     name: "Sizwe Ndlovu",
     title: "Lead Developer, KasiKreativ Marketplace",
-    quote: "As a platform for local artists, transaction fees are everything. EzeeVerse allows us to pay our creators faster and with lower overheads. Their API is clean, the documentation is excellent, and their sandbox made testing a breeze.",
+    quote: "The EzeeVerse API is one of the cleanest I've ever worked with. The documentation is superb, the sandbox environment is robust, and we were able to fully integrate crypto payouts for our artists in less than a week. Their developer support is top-notch.",
     initials: "SN",
   },
 ];
@@ -37,9 +37,9 @@ export default function TestimonialsSection() {
     <section id="testimonials" className="py-16 md:py-24 bg-background">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Powering Growth for African Innovators</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline">Trusted by Africa's Most Innovative Companies</h2>
           <p className="mt-4 text-lg text-foreground/80">
-            From local cafes to national e-commerce platforms, our merchants are our greatest advocates. Here's how EzeeVerse is changing the way they do business.
+            Our merchants are our best advocates. We are proud to be the engine of growth for businesses across South Africa, from bustling cafes to high-growth e-commerce platforms and beyond. Here are their stories.
           </p>
         </div>
 

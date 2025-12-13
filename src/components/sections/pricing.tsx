@@ -10,52 +10,54 @@ const pricingData = {
   ZAR: {
     standard: {
       fee: "1.5%",
-      description: "Ideal for growing businesses & e-commerce stores.",
+      description: "For startups, SMEs, and e-commerce stores ready for growth.",
       features: [
-        "Up to R500,000 monthly volume",
-        "All supported digital assets",
-        "Guaranteed Next-Day ZAR Settlement",
-        "Plugins for Shopify & WooCommerce",
-        "Full API Access",
-        "Email & Telephonic Business Hour Support"
+        "Up to R1,000,000 monthly volume",
+        "Acceptance of all supported digital assets",
+        "Guaranteed T+1 ZAR Settlement to any SA bank",
+        "One-click plugins for Shopify & WooCommerce",
+        "Full REST API and Sandbox Access",
+        "Business Hour Telephonic & Email Support"
       ]
     },
     enterprise: {
-      fee: "Custom",
-      description: "For high-volume merchants and platforms.",
+      fee: "Bespoke",
+      description: "For high-volume businesses and platforms seeking a financial partner.",
       features: [
-        "Everything in Standard, plus:",
-        "Custom, volume-based fee structures",
+        "All features from the Standard plan, plus:",
+        "Aggressive, volume-based fee structure",
         "Dedicated Account & Integration Manager",
-        "24/7 Premium Technical Support SLA",
-        "Bespoke Treasury & Multi-currency Services",
-        "Co-marketing & Partnership Opportunities"
+        "24/7/365 Premium Technical Support SLA",
+        "Custom Treasury & Multi-currency Services (USD, EUR)",
+        "Co-marketing & Strategic Partnership Programs",
+        "Early access to beta features"
       ]
     }
   },
   USD: {
     standard: {
       fee: "1.0%",
-      description: "For businesses operating primarily in USD.",
+      description: "For international businesses and those operating in USD.",
       features: [
-        "Up to $30,000 monthly volume",
-        "All supported digital assets",
-        "Guaranteed Next-Day USD Settlement",
-        "Plugins for Shopify & WooCommerce",
-        "Full API Access",
-        "International Email Support"
+        "Up to $50,000 in monthly transaction volume",
+        "Acceptance of all supported digital assets",
+        "Guaranteed T+1 USD Settlement via SWIFT/Fedwire",
+        "One-click plugins for Shopify & WooCommerce",
+        "Full REST API and Sandbox Access",
+        "Global Email Support with 24-hour response SLA"
       ]
     },
     enterprise: {
-      fee: "Custom",
-      description: "For global enterprises and platforms.",
+      fee: "Bespoke",
+      description: "For global enterprises and fintech platforms.",
       features: [
-        "Everything in Standard, plus:",
-        "Aggressive volume-based fee structures",
-        "Dedicated Global Account Manager",
-        "24/7 Premium Technical Support SLA",
-        "Advanced Multi-currency Treasury Solutions",
-        "Strategic Partnership Programs"
+        "All features from the Standard plan, plus:",
+        "Highly competitive, tailored fee structures",
+        "Dedicated Global Account Management Team",
+        "24/7/365 Premium Technical Support SLA",
+        "Advanced Multi-currency Treasury & FX Solutions",
+        "Strategic and technical partnership opportunities",
+        "Access to our core engineering team"
       ]
     }
   },
@@ -68,9 +70,9 @@ export default function PricingSection() {
     <section id="pricing" className="py-16 md:py-24 bg-secondary">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Fair, Transparent, and Built to Scale</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline">Simple, Transparent Pricing That Scales With You</h2>
           <p className="mt-4 text-lg text-foreground/80">
-            Focus on your growth, not on complex fees. Our pricing is simple: a small, predictable fee on transactions you actually process. No monthly costs, no setup charges, no hidden surprises.
+            We believe in radical transparency. Our pricing is designed to be predictable and fair, with a single fee on successful transactions. No hidden costs, no monthly retainers, no surprises.
           </p>
         </div>
 
@@ -91,15 +93,15 @@ export default function PricingSection() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           <Card className="flex flex-col bg-background">
             <CardHeader>
-              <CardTitle className="text-2xl">Standard</CardTitle>
+              <CardTitle className="text-2xl">Standard Plan</CardTitle>
               <CardDescription>{pricingData[currency].standard.description}</CardDescription>
             </CardHeader>
             <CardContent className="flex-grow">
               <div className="flex items-baseline gap-2">
                 <span className="text-5xl font-extrabold">{pricingData[currency].standard.fee}</span>
-                <span className="text-muted-foreground">per transaction</span>
+                <span className="text-muted-foreground">per successful transaction</span>
               </div>
-              <p className="text-muted-foreground mt-2 mb-6">All features included. Pay as you go.</p>
+              <p className="text-muted-foreground mt-2 mb-6">All the tools you need to get started.</p>
               <ul className="space-y-3 text-sm">
                 {pricingData[currency].standard.features.map(feat => (
                   <li key={feat} className="flex items-center">
@@ -110,18 +112,18 @@ export default function PricingSection() {
               </ul>
             </CardContent>
             <CardFooter className="mt-4">
-              <Button className="w-full" size="lg">Get Started</Button>
+              <Button className="w-full" size="lg">Start with Standard</Button>
             </CardFooter>
           </Card>
           <Card className="border-primary/80 border-2 flex flex-col relative shadow-primary/20 shadow-xl bg-background">
             <div className="absolute top-0 right-4 -mt-3 bg-primary text-primary-foreground px-3 py-1 text-sm font-semibold rounded-full">High Volume</div>
             <CardHeader>
-              <CardTitle className="text-2xl">Enterprise</CardTitle>
+              <CardTitle className="text-2xl">Enterprise Plan</CardTitle>
               <CardDescription>{pricingData[currency].enterprise.description}</CardDescription>
             </CardHeader>
             <CardContent className="flex-grow">
               <div className="text-5xl font-extrabold mb-4">{pricingData[currency].enterprise.fee}</div>
-              <p className="text-muted-foreground mb-6">Let's design a plan that fits your scale.</p>
+              <p className="text-muted-foreground mb-6">A true partnership with tailored solutions.</p>
               <ul className="space-y-3 text-sm">
                 {pricingData[currency].enterprise.features.map(feat => (
                   <li key={feat} className="flex items-center">
@@ -132,7 +134,7 @@ export default function PricingSection() {
               </ul>
             </CardContent>
             <CardFooter className="mt-4">
-              <Button className="w-full" variant="outline" size="lg">Contact Sales</Button>
+              <Button className="w-full" variant="outline" size="lg">Contact Enterprise Sales</Button>
             </CardFooter>
           </Card>
         </div>

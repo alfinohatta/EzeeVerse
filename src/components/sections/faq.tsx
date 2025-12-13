@@ -2,28 +2,28 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 
 const faqs = [
   {
-    question: "How are you different from simply accepting crypto to my own wallet?",
-    answer: "Three ways: 1) Volatility Shield: We guarantee the ZAR/USD value at the moment of sale, protecting your business from price swings. 2) Automation: Our system handles tracking, reconciliation, and automated bank payouts, saving you hours of admin. 3) Compliance: We provide a full audit trail and operate within South African financial regulations, keeping your business secure and compliant.",
+    question: "How do you protect me from crypto's price volatility?",
+    answer: "This is our core value proposition. The moment your customer pays, we lock in the ZAR or USD value of the transaction. The crypto amount they send is irrelevant to you. Whether the market goes up or down 10% in the next five minutes, you receive the exact fiat value you charged, guaranteed. We absorb 100% of the volatility risk.",
   },
   {
-    question: "What are the *exact* fees? Are there any other costs?",
-    answer: "Our standard fee is a flat 1.5% on the ZAR value of each successful transaction. There are no setup fees, no monthly subscriptions, no payout fees, and no hidden costs. For high-volume businesses, we offer custom pricing. The price you see is the price you pay.",
+    question: "What are the *total* costs? Are there any hidden fees?",
+    answer: "We believe in radical transparency. Our Standard plan is a flat 1.5% fee on the ZAR value of each successful transaction. That's it. There are no setup fees, no monthly subscriptions, no PCI compliance fees, and no extra charges for payouts. For high-volume businesses on our Enterprise plan, this fee is lower. The price you see is the only price you pay.",
   },
   {
-    question: "How secure is the platform for me and my customers?",
-    answer: "Security is paramount. Customer payments are made from their own non-custodial wallets. Our platform uses industry-leading protocols for transaction processing and is partnered with Chainalysis for real-time risk monitoring. Your fiat payouts are handled via PayFast, a leading South African payment gateway.",
+    question: "How does the settlement process actually work?",
+    answer: "It's fully automated. Throughout the day, your crypto transactions accumulate in your EzeeVerse merchant account. At the end of the business day, our system automatically converts the total balance to your chosen currency (ZAR/USD) and initiates a payout via our secure banking partners. The funds reflect in your corporate bank account the next business day.",
   },
   {
-    question: "Can I choose to keep some of the crypto I receive?",
-    answer: "Our core service is focused on risk-free fiat settlement. However, our Enterprise plan offers bespoke treasury management solutions, which can include options for holding a percentage of your revenue in digital assets like BTC, ETH, or stablecoins. Contact our sales team to discuss your specific needs.",
+    question: "Is this compliant with South African financial regulations?",
+    answer: "Absolutely. We work closely with legal and financial experts to ensure our platform operates in full compliance with the FIC Act and other relevant South African financial regulations. We partner with industry leaders like Chainalysis for AML/CFT transaction monitoring, providing a full audit trail for your peace of mind.",
   },
   {
-    question: "What does the integration process look like?",
-    answer: "For platforms like Shopify or WooCommerce, it's as simple as installing our plugin and adding your API keys—you can be live in under 30 minutes. For custom websites or apps, our API is RESTful, well-documented, and comes with a sandbox environment. A developer can typically complete a basic integration in a single afternoon.",
+    question: "What is the technical integration process for a custom website?",
+    answer: "Our platform is built API-first. Integration is a straightforward process for any competent developer. It involves making a RESTful API call from your backend to generate a unique payment address and amount for each order. You then display this as a QR code or details on your frontend. We provide comprehensive documentation, SDKs, and a live sandbox environment to make the process as smooth as possible.",
   },
   {
-    question: "Do my customers need to be EzeeVerse users?",
-    answer: "No. Your customers can pay from any compatible cryptocurrency wallet they already use, such as MetaMask, Trust Wallet, or directly from exchanges like Luno or Binance. This maximizes convenience and removes friction at checkout.",
+    question: "Do my customers need an EzeeVerse account to pay me?",
+    answer: "No, and this is a crucial point. Your customers can pay you from any cryptocurrency wallet or exchange they already use and trust, including Luno, Binance, MetaMask, Trust Wallet, and hundreds more. This 'open loop' approach maximizes convenience and removes all friction at the point of sale.",
   },
 ];
 
@@ -32,9 +32,9 @@ export default function FaqSection() {
     <section id="faq" className="py-16 md:py-24 bg-secondary">
       <div className="container max-w-4xl mx-auto">
         <div className="text-center">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Your Questions, Answered.</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline">Frequently Asked Questions</h2>
           <p className="mt-4 text-lg text-foreground/80">
-            We've compiled answers to the most common queries from merchants considering our platform. If your question isn't here, we're always ready to chat.
+            Here are direct answers to the most common and important questions we receive from prospective merchants. If your query isn't here, our team is ready to provide a detailed response.
           </p>
         </div>
         <Accordion type="single" collapsible className="w-full mt-12 bg-background p-4 rounded-lg">

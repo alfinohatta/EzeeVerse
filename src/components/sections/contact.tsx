@@ -39,13 +39,13 @@ export default function ContactSection() {
   useEffect(() => {
     if (state?.type === 'success') {
       toast({
-        title: 'Message Sent!',
+        title: 'Inquiry Sent!',
         description: state.message,
       });
       form.reset();
     } else if (state?.type === 'error') {
       toast({
-        title: 'Error',
+        title: 'Submission Error',
         description: state.message,
         variant: 'destructive',
       });
@@ -58,9 +58,9 @@ export default function ContactSection() {
     <section id="contact" className="py-16 md:py-24">
       <div className="container max-w-3xl mx-auto">
         <div className="text-center">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Ready to Get Started?</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline">Let's Build Together</h2>
           <p className="mt-4 text-lg text-foreground/80">
-            The next step is a conversation. Whether you're ready to integrate today, require a custom enterprise solution, or simply have a few more questions, our team is standing by to help you.
+            Every great partnership begins with a conversation. Whether you are ready to onboard, require a bespoke enterprise solution, or have technical questions for our team, we're ready to connect. Fill out the form below, and our integration specialists will be in touch.
           </p>
         </div>
 
@@ -83,7 +83,7 @@ export default function ContactSection() {
                 name="name"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Full Name</FormLabel>
+                    <FormLabel>Your Full Name</FormLabel>
                     <FormControl>
                       <Input placeholder="e.g. Jabu Nkosi" {...field} />
                     </FormControl>
@@ -96,9 +96,9 @@ export default function ContactSection() {
                 name="email"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Email Address</FormLabel>
+                    <FormLabel>Your Business Email</FormLabel>
                     <FormControl>
-                      <Input placeholder="you@yourcompany.com" {...field} />
+                      <Input placeholder="you@yourcompany.co.za" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -123,10 +123,10 @@ export default function ContactSection() {
               name="message"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>How can we help?</FormLabel>
+                  <FormLabel>Your Message</FormLabel>
                   <FormControl>
                     <Textarea
-                      placeholder="Tell us a bit about your business, estimated monthly transaction volume, and any specific questions you have..."
+                      placeholder="Please tell us a bit about your business, your estimated monthly transaction volume, and any specific requirements or questions you have."
                       className="min-h-[120px]"
                       {...field}
                     />
@@ -137,7 +137,7 @@ export default function ContactSection() {
             />
             <Button type="submit" className="w-full" size="lg" disabled={formState.isSubmitting}>
               {formState.isSubmitting && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
-              Send Inquiry
+              Submit Inquiry
             </Button>
           </form>
         </Form>

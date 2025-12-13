@@ -4,20 +4,20 @@ import { ArrowRight, ShoppingCart, Monitor, Banknote } from "lucide-react";
 const services = [
   {
     id: "service-pos",
-    title: "Physical Retail & ePOS",
-    description: "Upgrade your in-store experience with our cutting-edge electronic Point-of-Sale. Our system generates dynamic QR codes for each transaction, allowing customers to pay with any supported cryptocurrency from their mobile wallet. It's cashier-friendly, settles instantly, and integrates with your existing inventory management.",
+    title: "In-Person & Retail (ePOS)",
+    description: "Transform your physical checkout with our state-of-the-art electronic Point-of-Sale solution. Our system generates a unique QR code for every sale, enabling customers to pay instantly from any mobile crypto wallet. It's designed for speed and simplicity, ensuring your cashiers can operate it with minimal training.",
     Icon: ShoppingCart,
   },
   {
     id: "service-online",
-    title: "Digital & E-Commerce",
-    description: "From startups to enterprises, our suite of online payment tools has you covered. Use our pre-built plugins for platforms like Shopify and WooCommerce for a no-code setup, or leverage our powerful, well-documented API to craft a fully custom, branded payment experience on your website or mobile app.",
+    title: "E-Commerce & Digital Payments",
+    description: "Integrate crypto payments into your online business in minutes. Use our one-click plugins for major platforms like Shopify and WooCommerce for a no-code setup, or use our developer-centric REST API to build a completely bespoke, deeply integrated payment experience on your website or mobile application.",
     Icon: Monitor,
   },
   {
     id: "service-settlement",
-    title: "Treasury & Settlement",
-    description: "Our core value proposition is removing complexity and risk. We handle the entire conversion process, providing guaranteed exchange rates at the time of transaction. Choose to receive ZAR, USD, or other major currencies, with automated payouts that arrive in your bank account the very next business day.",
+    title: "Automated Treasury & Settlement",
+    description: "This is our core innovation. We abstract away all the complexity and risk of handling cryptocurrency. Our platform provides guaranteed exchange rates and automatically converts your crypto earnings into fiat, paying out to your bank account the next business day. It's the power of crypto, with the predictability of cash.",
     Icon: Banknote,
   },
 ];
@@ -27,9 +27,9 @@ export default function ServicesSection() {
     <section id="services" className="py-16 md:py-24 bg-secondary">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">The Complete Toolkit for Digital Asset Commerce</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline">The Financial OS for Modern African Business</h2>
           <p className="mt-4 text-lg text-foreground/80">
-            EzeeVerse offers a vertically-integrated suite of products that manage the entire lifecycle of a digital currency transaction. From customer checkout to your bank account, we provide the infrastructure for your business to thrive in the new economy.
+            EzeeVerse provides a fully integrated suite of products designed to manage the entire transaction lifecycle. From the moment a customer decides to pay, to the moment the funds arrive in your bank account, we provide the robust infrastructure needed for your business to operate in the global digital economy.
           </p>
         </div>
 
@@ -48,7 +48,7 @@ export default function ServicesSection() {
                 </CardContent>
                 <div className="p-6 pt-0">
                    <a href="#contact" className="font-semibold text-primary hover:underline flex items-center justify-center">
-                    Learn More <ArrowRight className="ml-2 h-4 w-4" />
+                    Discuss Integration <ArrowRight className="ml-2 h-4 w-4" />
                    </a>
                 </div>
               </Card>

@@ -3,27 +3,27 @@ import { CheckCircle, Shield, Globe, Zap } from "lucide-react";
 
 export default function AboutSection() {
   const features = [
-    { text: "Seamless Crypto-to-Fiat Conversion", icon: Zap },
-    { text: "Enterprise-Grade Security Protocols", icon: Shield },
-    { text: "Global Reach with Local Payouts", icon: Globe },
-    { text: "Next-Business-Day Fiat Settlements", icon: CheckCircle },
+    { text: "Frictionless Value Transfer: Leverage crypto for speed, not speculation.", icon: Zap },
+    { text: "Ironclad Security & Compliance: Enterprise-grade security in a regulated framework.", icon: Shield },
+    { text: "Borderless Commerce, Local Settlement: Access global markets, receive local currency.", icon: Globe },
+    { text: "Guaranteed Payouts: Your revenue is shielded from market volatility, settled promptly.", icon: CheckCircle },
   ];
 
   return (
     <section id="about" className="py-16 md:py-24 bg-background">
       <div className="container grid md:grid-cols-2 gap-12 items-center">
         <div>
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Born in Africa, Built for the World</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline">From African Soil, For a Digital Globe</h2>
           <p className="mt-4 text-lg text-foreground/80">
-            EzeeVerse is the commercial engine of Ezeebit, one of South Africa's original crypto pioneers. While Ezeebit focused on building robust infrastructure, EzeeVerse is our answer to a critical question: how do we make digital assets a real, practical part of everyday commerce for African businesses?
+            EzeeVerse wasn't born in a boardroom; it was forged from a decade of experience building resilient crypto infrastructure in South Africa with our parent, Ezeebit. We saw the blockchain's raw power but also its profound user-unfriendliness. EzeeVerse is our answer. It's the commercial-grade engine designed to make digital assets a boringly reliable and exceptionally efficient tool for African businesses.
           </p>
           <p className="mt-4 text-foreground/70">
-            Our mission is to abstract away the complexity of the blockchain. We believe merchants shouldn't need to be crypto experts to benefit from its advantages. By providing a secure, compliant, and incredibly fast payment layer, we empower businesses to tap into a global, tech-savvy customer base, reduce transaction costs, and shield themselves from market volatility. We are not just a payment gateway; we are a bridge to the future of the African digital economy.
+            Our guiding philosophy is "complexity abstraction." We believe a merchant in Durban or a developer in Nairobi shouldn't need a PhD in cryptography to benefit from decentralized finance. Our mission is to build the secure, compliant, and hyper-efficient financial rails that connect African businesses to the burgeoning global digital economy. We're not just a payment processor; we're building a foundational layer for Africa's digital future, enabling businesses to reduce overhead, mitigate risk, and compete on a global stage.
           </p>
         </div>
         <Card className="bg-secondary/50">
           <CardContent className="p-8">
-            <h3 className="text-2xl font-semibold mb-6">Our Core Commitments</h3>
+            <h3 className="text-2xl font-semibold mb-6">Our Foundational Pillars</h3>
             <ul className="space-y-4">
               {features.map((feature, index) => (
                 <li key={index} className="flex items-start">
