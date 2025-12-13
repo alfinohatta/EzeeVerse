@@ -1,7 +1,6 @@
 "use client";
 
-import { useEffect } from 'react';
-import { useFormState } from 'react-dom';
+import { useEffect, useActionState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -24,7 +23,7 @@ type ContactFormValues = z.infer<typeof contactFormSchema>;
 
 export default function ContactSection() {
   const { toast } = useToast();
-  const [state, formAction] = useFormState(handleContactForm, null);
+  const [state, formAction] = useActionState(handleContactForm, null);
 
   const form = useForm<ContactFormValues>({
     resolver: zodResolver(contactFormSchema),
@@ -100,7 +99,7 @@ export default function ContactSection() {
                   <FormItem>
                     <FormLabel>Email Address</FormLabel>
                     <FormControl>
-                      <Input placeholder="you@company.com" {...field} />
+                      <Input placeholder="you@example.com" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -127,13 +126,17 @@ export default function ContactSection() {
                 <FormItem>
                   <FormLabel>Message</FormLabel>
                   <FormControl>
-                    <Textarea rows={5} placeholder="How can we help you?" {...field} />
+                    <Textarea
+                      placeholder="Tell us how we can help..."
+                      className="min-h-[120px]"
+                      {...field}
+                    />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
               )}
             />
-            <Button type="submit" disabled={formState.isSubmitting} className="w-full">
+            <Button type="submit" className="w-full" size="lg" disabled={formState.isSubmitting}>
               {formState.isSubmitting && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
               Send Message
             </Button>
