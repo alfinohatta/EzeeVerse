@@ -5,65 +5,65 @@ const testimonials = [
   {
     id: "testimonial-avatar-1",
     name: "Jabu Nkosi",
-    title: "Owner, Cape Town Cafe",
-    quote: "EzeeVerse was a game-changer. We started accepting crypto payments within an hour, and our international tourist customers absolutely love the convenience. The next-day ZAR payouts are reliable and fantastic for cash flow.",
+    title: "Owner, The Grind Coffee Co.",
+    quote: "Adopting EzeeVerse at our Cape Town cafes was a revelation. We tap into the tourist market effortlessly. The best part? Seeing crypto sales from the day appear as ZAR in our bank account the next morning without fail. It's magic for our cash flow.",
     initials: "JN",
   },
   {
     id: "testimonial-avatar-2",
     name: "Aisha Patel",
-    title: "Founder, Urban Style Online",
-    quote: "Integrating Ezeebit's online checkout for our Shopify store was incredibly simple. Their low fees have noticeably improved our margins on high-value items. Highly recommended for any e-commerce store in SA.",
+    title: "Founder, Safari Supply Online",
+    quote: "The WooCommerce plugin was a 15-minute setup. We saw our first BTC sale the same day. For our high-ticket items, the 1.5% fee is a massive saving over credit cards. It's a no-brainer for any serious e-commerce business in SA.",
     initials: "AP",
   },
   {
     id: "testimonial-avatar-3",
     name: "David van der Merwe",
-    title: "CFO, TechLogix SA",
-    quote: "As an enterprise client, the custom integration and dedicated support from the EzeeVerse team have been exceptional. They provide a level of service that understands the needs of a large-scale business.",
+    title: "CFO, TechLogix SA (Pty) Ltd",
+    quote: "The EzeeVerse team's enterprise support is in a different league. They provided a custom API for our billing system and a dedicated treasury solution for handling multi-currency settlements. They're not just a vendor; they're a true technology partner.",
     initials: "DV",
   },
   {
     id: "testimonial-avatar-4",
-    name: "Thabo Mbeki",
-    title: "FinTech Blogger, 'Crypto Chronicles'",
-    quote: "Finally, a crypto payment solution that understands the African market. The platform is robust, the user experience is polished, and the guaranteed fiat settlement is the crucial feature that merchants have been waiting for.",
-    initials: "TM",
+    name: "Sizwe Ndlovu",
+    title: "Lead Developer, KasiKreativ Marketplace",
+    quote: "As a platform for local artists, transaction fees are everything. EzeeVerse allows us to pay our creators faster and with lower overheads. Their API is clean, the documentation is excellent, and their sandbox made testing a breeze.",
+    initials: "SN",
   },
 ];
 
 export default function TestimonialsSection() {
   return (
-    <section id="testimonials" className="py-16 md:py-24 bg-secondary">
+    <section id="testimonials" className="py-16 md:py-24 bg-background">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Trusted by South African Businesses</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline">Powering Growth for African Innovators</h2>
           <p className="mt-4 text-lg text-foreground/80">
-            Don't just take our word for it. Here's what our merchants and partners have to say about their experience with EzeeVerse.
+            From local cafes to national e-commerce platforms, our merchants are our greatest advocates. Here's how EzeeVerse is changing the way they do business.
           </p>
         </div>
 
         <Carousel
           opts={{ align: "start", loop: true }}
-          className="w-full max-w-5xl mx-auto mt-12"
+          className="w-full max-w-6xl mx-auto mt-12"
         >
           <CarouselContent>
             {testimonials.map((testimonial) => (
               <CarouselItem key={testimonial.id} className="md:basis-1/2 lg:basis-1/3">
                 <div className="p-1 h-full">
-                  <Card className="h-full flex flex-col bg-background">
+                  <Card className="h-full flex flex-col bg-secondary/30">
                     <CardContent className="p-6 flex-grow">
-                      <blockquote className="italic text-foreground/90 border-l-4 border-primary pl-4">
+                      <blockquote className="italic text-foreground/90 border-l-4 border-primary pl-4 py-2">
                         "{testimonial.quote}"
                       </blockquote>
                     </CardContent>
-                    <div className="p-6 pt-0 bg-secondary/50 rounded-b-lg mt-auto">
+                    <div className="p-6 pt-2 bg-secondary/50 rounded-b-lg mt-auto">
                       <div className="flex items-center">
-                        <div className="h-12 w-12 mr-4 rounded-full bg-primary/20 flex items-center justify-center font-bold text-primary">
+                        <div className="h-12 w-12 mr-4 rounded-full bg-primary/20 flex items-center justify-center font-bold text-primary text-lg">
                           {testimonial.initials}
                         </div>
                         <div>
-                          <p className="font-semibold">{testimonial.name}</p>
+                          <p className="font-semibold text-base">{testimonial.name}</p>
                           <p className="text-sm text-muted-foreground">{testimonial.title}</p>
                         </div>
                       </div>
@@ -73,8 +73,8 @@ export default function TestimonialsSection() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious />
-          <CarouselNext />
+          <CarouselPrevious className="ml-[-2.5rem]" />
+          <CarouselNext className="mr-[-2.5rem]" />
         </Carousel>
       </div>
     </section>

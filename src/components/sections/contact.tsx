@@ -56,11 +56,11 @@ export default function ContactSection() {
 
   return (
     <section id="contact" className="py-16 md:py-24">
-      <div className="container max-w-2xl mx-auto">
+      <div className="container max-w-3xl mx-auto">
         <div className="text-center">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Let's Connect</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline">Ready to Get Started?</h2>
           <p className="mt-4 text-lg text-foreground/80">
-            Whether you're ready to integrate, have a question about our enterprise solutions, or just want to learn more, our team is ready to help. Fill out the form below and we'll be in touch shortly.
+            The next step is a conversation. Whether you're ready to integrate today, require a custom enterprise solution, or simply have a few more questions, our team is standing by to help you.
           </p>
         </div>
 
@@ -68,16 +68,14 @@ export default function ContactSection() {
           <form
             action={formAction}
             className="mt-12 space-y-6"
-            onSubmit={form.handleSubmit(() => form.trigger().then(isValid => {
-                if (isValid) {
-                    const formData = new FormData();
-                    const data = form.getValues();
-                    Object.keys(data).forEach(key => {
-                        formData.append(key, (data as any)[key]);
-                    });
-                    formAction(formData);
-                }
-            }))}
+            onSubmit={form.handleSubmit(() => {
+                const formData = new FormData();
+                const data = form.getValues();
+                Object.keys(data).forEach(key => {
+                    formData.append(key, (data as any)[key]);
+                });
+                formAction(formData);
+            })}
           >
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <FormField
@@ -87,7 +85,7 @@ export default function ContactSection() {
                   <FormItem>
                     <FormLabel>Full Name</FormLabel>
                     <FormControl>
-                      <Input placeholder="John Doe" {...field} />
+                      <Input placeholder="e.g. Jabu Nkosi" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -100,7 +98,7 @@ export default function ContactSection() {
                   <FormItem>
                     <FormLabel>Email Address</FormLabel>
                     <FormControl>
-                      <Input placeholder="you@example.com" {...field} />
+                      <Input placeholder="you@yourcompany.com" {...field} />
                     </FormControl>
                     <FormMessage />
                   </FormItem>
@@ -112,9 +110,9 @@ export default function ContactSection() {
               name="company"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Company (Optional)</FormLabel>
+                  <FormLabel>Company Name (Optional)</FormLabel>
                   <FormControl>
-                    <Input placeholder="Your Company Inc." {...field} />
+                    <Input placeholder="e.g. Safari Supply Online" {...field} />
                   </FormControl>
                   <FormMessage />
                 </FormItem>
@@ -125,10 +123,10 @@ export default function ContactSection() {
               name="message"
               render={({ field }) => (
                 <FormItem>
-                  <FormLabel>Message</FormLabel>
+                  <FormLabel>How can we help?</FormLabel>
                   <FormControl>
                     <Textarea
-                      placeholder="Tell us about your business needs, volume, and any questions you have..."
+                      placeholder="Tell us a bit about your business, estimated monthly transaction volume, and any specific questions you have..."
                       className="min-h-[120px]"
                       {...field}
                     />
@@ -139,7 +137,7 @@ export default function ContactSection() {
             />
             <Button type="submit" className="w-full" size="lg" disabled={formState.isSubmitting}>
               {formState.isSubmitting && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
-              Send Message
+              Send Inquiry
             </Button>
           </form>
         </Form>
