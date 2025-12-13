@@ -1,14 +1,10 @@
-import Image from "next/image";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
-
-const partnerIds = [
-  "partner-logo-1",
-  "partner-logo-2",
-  "partner-logo-3",
-  "partner-logo-4",
-];
-
 export default function PartnersSection() {
+  const partners = [
+    "TechCorp",
+    "FinSolutions",
+    "RetailKing",
+    "eComPros",
+  ]
   return (
     <section id="partners" className="py-16 md:py-24">
       <div className="container">
@@ -17,22 +13,11 @@ export default function PartnersSection() {
           <p className="mt-2 text-muted-foreground">We are proud to collaborate with industry leaders.</p>
         </div>
         <div className="mt-10 grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
-          {partnerIds.map((id) => {
-            const image = PlaceHolderImages.find((img) => img.id === id);
-            if (!image) return null;
-            return (
-              <div key={id} className="flex justify-center">
-                <Image
-                  src={image.imageUrl}
-                  alt={image.description}
-                  width={200}
-                  height={100}
-                  className="object-contain"
-                  data-ai-hint={image.imageHint}
-                />
+          {partners.map((partner) => (
+              <div key={partner} className="flex justify-center">
+                <p className="text-xl font-semibold text-muted-foreground">{partner}</p>
               </div>
-            );
-          })}
+            ))}
         </div>
       </div>
     </section>

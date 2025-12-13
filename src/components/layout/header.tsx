@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
-import { Menu, X, BotMessageSquare } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { cn } from '@/lib/utils';
@@ -19,7 +19,6 @@ const navItems = [
   { href: '#faq', label: 'FAQ' },
   { href: '#careers', label: 'Careers' },
   { href: '#contact', label: 'Contact' },
-  { href: '#crypto-advisory', label: 'AI Advisory' },
 ];
 
 export default function Header() {
@@ -30,7 +29,6 @@ export default function Header() {
       <div className="container flex h-14 max-w-screen-2xl items-center">
         <div className="mr-4 flex">
           <Link href="#home" className="mr-6 flex items-center space-x-2">
-            <BotMessageSquare className="h-6 w-6 text-primary" />
             <span className="font-bold sm:inline-block">EzeeVerse</span>
           </Link>
         </div>
@@ -58,7 +56,6 @@ export default function Header() {
             <SheetContent side="left">
               <div className="flex flex-col h-full py-6">
                 <Link href="#home" className="mb-8 flex items-center space-x-2" onClick={() => setIsMobileMenuOpen(false)}>
-                  <BotMessageSquare className="h-6 w-6 text-primary" />
                   <span className="font-bold">EzeeVerse</span>
                 </Link>
                 <nav className="flex flex-col space-y-4">

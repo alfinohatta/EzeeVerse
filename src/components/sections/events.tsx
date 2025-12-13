@@ -1,7 +1,5 @@
-import Image from "next/image";
 import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { Calendar, MapPin } from "lucide-react";
 
 const events = [
@@ -32,21 +30,8 @@ export default function EventsSection() {
           </p>
         </div>
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 gap-8">
-          {events.map((event) => {
-            const image = PlaceHolderImages.find((img) => img.id === event.id);
-            return (
+          {events.map((event) => (
               <Card key={event.id} className="bg-background">
-                {image && (
-                  <div className="relative h-56 w-full">
-                    <Image
-                      src={image.imageUrl}
-                      alt={event.title}
-                      fill
-                      className="object-cover rounded-t-lg"
-                      data-ai-hint={image.imageHint}
-                    />
-                  </div>
-                )}
                 <CardHeader>
                   <CardTitle>{event.title}</CardTitle>
                   <div className="flex items-center text-sm text-muted-foreground pt-2 gap-4">
@@ -65,8 +50,7 @@ export default function EventsSection() {
                   <Button variant="outline">Learn More</Button>
                 </CardFooter>
               </Card>
-            );
-          })}
+            ))}
         </div>
       </div>
     </section>

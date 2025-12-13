@@ -1,7 +1,6 @@
 "use server";
 
 import { z } from 'zod';
-import { cryptoAdvisory, type CryptoAdvisoryInput, type CryptoAdvisoryOutput } from '@/ai/flows/crypto-advisory-tool';
 
 const contactFormSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters."),
@@ -33,27 +32,4 @@ export async function handleContactForm(prevState: any, formData: FormData) {
     type: "success",
     message: 'Thank you for your message! We will get back to you soon.',
   };
-}
-
-const advisorySchema = z.object({
-    investmentAmount: z.coerce.number().min(1, "Investment amount is required."),
-    riskTolerance: z.enum(['low', 'medium', 'high']),
-    investmentGoals: z.string().min(3, "Investment goals are required."),
-    preferredCryptocurrencies: z.string().optional(),
-});
-
-export async function getAdvisory(input: CryptoAdvisoryInput): Promise<{ data: CryptoAdvisoryOutput | null, error: string | null }> {
-    const validatedFields = advisorySchema.safeParse(input);
-
-    if (!validatedFields.success) {
-        return { data: null, error: "Invalid input." };
-    }
-
-    try {
-        const result = await cryptoAdvisory(validatedFields.data);
-        return { data: result, error: null };
-    } catch (e) {
-        console.error(e);
-        return { data: null, error: "Failed to get advisory from AI. Please try again later." };
-    }
 }

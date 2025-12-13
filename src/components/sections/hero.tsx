@@ -1,4 +1,4 @@
-import { CharacterCard } from '@/components/character-card';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 
 export default function HeroSection() {
@@ -23,21 +23,30 @@ export default function HeroSection() {
         </div>
 
         <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <CharacterCard
-            characterId="hero-character-1"
-            title="ePOS Payments"
-            description="Accept crypto in-store with our intuitive Point-of-Sale system."
-          />
-          <CharacterCard
-            characterId="hero-character-2"
-            title="Online Checkout"
-            description="Integrate crypto payments into your e-commerce platform effortlessly."
-          />
-          <CharacterCard
-            characterId="hero-character-3"
-            title="Fast Fiat Settlement"
-            description="Receive next-business-day payouts in ZAR directly to your bank account."
-          />
+          <Card>
+            <CardHeader>
+                <CardTitle>ePOS Payments</CardTitle>
+            </CardHeader>
+            <CardContent>
+                <CardDescription>Accept crypto in-store with our intuitive Point-of-Sale system.</CardDescription>
+            </CardContent>
+          </Card>
+          <Card>
+            <CardHeader>
+                <CardTitle>Online Checkout</CardTitle>
+            </CardHeader>
+            <CardContent>
+                <CardDescription>Integrate crypto payments into your e-commerce platform effortlessly.</CardDescription>
+            </CardContent>
+          </Card>
+          <Card>
+            <CardHeader>
+                <CardTitle>Fast Fiat Settlement</CardTitle>
+            </CardHeader>
+            <CardContent>
+                <CardDescription>Receive next-business-day payouts in ZAR directly to your bank account.</CardDescription>
+            </CardContent>
+          </Card>
         </div>
       </div>
     </section>

@@ -9,7 +9,6 @@ import EventsSection from '@/components/sections/events';
 import FaqSection from '@/components/sections/faq';
 import CareersSection from '@/components/sections/careers';
 import ContactSection from '@/components/sections/contact';
-import CryptoAdvisorySection from '@/components/sections/crypto-advisory';
 
 export default function Home() {
   return (
@@ -23,7 +22,6 @@ export default function Home() {
       <PartnersSection />
       <EventsSection />
       <FaqSection />
-      <CryptoAdvisorySection />
       <CareersSection />
       <ContactSection />
     </>

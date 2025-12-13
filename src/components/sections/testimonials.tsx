@@ -1,8 +1,6 @@
-import Image from "next/image";
 import { Card, CardContent } from "@/components/ui/card";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "@/components/ui/carousel";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 
 const testimonials = [
   {
@@ -42,7 +40,6 @@ export default function TestimonialsSection() {
         >
           <CarouselContent>
             {testimonials.map((testimonial, index) => {
-              const image = PlaceHolderImages.find((img) => img.id === testimonial.id);
               return (
                 <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
                   <div className="p-1">
@@ -52,12 +49,9 @@ export default function TestimonialsSection() {
                       </CardContent>
                       <div className="p-6 pt-0 bg-secondary/50 rounded-b-lg mt-auto">
                         <div className="flex items-center">
-                            {image && (
-                                <Avatar className="h-12 w-12 mr-4">
-                                    <AvatarImage src={image.imageUrl} alt={testimonial.name} data-ai-hint={image.imageHint} />
-                                    <AvatarFallback>{testimonial.name.charAt(0)}</AvatarFallback>
-                                </Avatar>
-                            )}
+                            <Avatar className="h-12 w-12 mr-4">
+                                <AvatarFallback>{testimonial.name.split(' ').map(n => n[0]).join('')}</AvatarFallback>
+                            </Avatar>
                           <div>
                             <p className="font-semibold">{testimonial.name}</p>
                             <p className="text-sm text-muted-foreground">{testimonial.title}</p>

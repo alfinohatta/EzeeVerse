@@ -1,23 +1,24 @@
-import Image from "next/image";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ShoppingCart, Monitor, Banknote } from "lucide-react";
 
 const services = [
   {
     id: "service-pos",
     title: "In-Store ePOS",
     description: "Our state-of-the-art electronic Point-of-Sale (ePOS) platform allows your physical store to accept a wide range of cryptocurrencies and stablecoins as easily as a credit card.",
+    Icon: ShoppingCart,
   },
   {
     id: "service-online",
     title: "Online Checkout",
     description: "Integrate our robust payment gateway into your website or app. Offer your online customers a secure and seamless way to pay with their preferred digital assets.",
+    Icon: Monitor,
   },
   {
     id: "service-settlement",
     title: "Stablecoin-to-Fiat Settlement",
     description: "Mitigate volatility risk with automatic conversion of stablecoins to your local fiat currency (e.g., ZAR), with funds settled to your bank account the next business day.",
+    Icon: Banknote,
   },
 ];
 
@@ -34,24 +35,15 @@ export default function ServicesSection() {
 
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service) => {
-            const image = PlaceHolderImages.find((img) => img.id === service.id);
             return (
-              <Card key={service.id} className="flex flex-col">
-                {image && (
-                  <div className="relative h-48 w-full">
-                    <Image
-                      src={image.imageUrl}
-                      alt={service.title}
-                      fill
-                      className="object-cover rounded-t-lg"
-                      data-ai-hint={image.imageHint}
-                    />
-                  </div>
-                )}
+              <Card key={service.id} className="flex flex-col text-center items-center">
                 <CardHeader>
-                  <CardTitle>{service.title}</CardTitle>
+                    <div className="bg-primary/10 p-4 rounded-full">
+                        <service.Icon className="h-8 w-8 text-primary" />
+                    </div>
                 </CardHeader>
                 <CardContent className="flex-grow">
+                  <CardTitle className="mb-2">{service.title}</CardTitle>
                   <p className="text-muted-foreground">{service.description}</p>
                 </CardContent>
                 <div className="p-6 pt-0">
