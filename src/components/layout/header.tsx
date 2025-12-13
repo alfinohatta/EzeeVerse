@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu, X } from 'lucide-react';
+import { Menu } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { cn } from '@/lib/utils';
@@ -60,7 +60,7 @@ export default function Header() {
               href={item.href}
               className={cn(
                 "transition-colors hover:text-primary",
-                `#${activeSection}` === item.href ? 'text-primary' : ''
+                `#${activeSection}` === item.href ? 'text-primary' : 'text-muted-foreground'
               )}
             >
               {item.label}
@@ -88,7 +88,7 @@ export default function Header() {
                       href={item.href}
                       className={cn(
                         "text-lg font-medium transition-colors hover:text-primary",
-                         `#${activeSection}` === item.href ? 'text-primary' : ''
+                         `#${activeSection}` === item.href ? 'text-primary' : 'text-muted-foreground'
                       )}
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
