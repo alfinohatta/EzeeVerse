@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "char-btc",
+      "description": "Bitcoin",
+      "imageUrl": "https://images.unsplash.com/photo-1761083042225-ed8fae388971?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8b3JhbmdlJTIwY29pbnxlbnwwfHx8fDE3NjU2MDQ5NDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "orange coin"
+    },
+    {
+      "id": "char-eth",
+      "description": "Ethereum",
+      "imageUrl": "https://images.unsplash.com/photo-1603847734787-9e8a3f3e9d60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxibHVlJTIwY3J5c3RhbHxlbnwwfHx8fDE3NjU1NDgzNTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "blue crystal"
+    },
+    {
+      "id": "char-usdt",
+      "description": "Tether",
+      "imageUrl": "https://images.unsplash.com/photo-1628847351200-a0abd12f2e7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxncmVlbiUyMHRva2VufGVufDB8fHx8MTc2NTYwNDk0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "green token"
+    }
+  ]
 }
