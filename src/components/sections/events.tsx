@@ -28,7 +28,7 @@ const events = [
 
 export default function EventsSection() {
   return (
-    <section id="events" className="py-16 md:py-24 bg-background">
+    <section id="events" className="py-16 md:py-24 bg-transparent">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">Join the Conversation</h2>
@@ -38,7 +38,7 @@ export default function EventsSection() {
         </div>
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 items-stretch">
           {events.map((event) => (
-              <Card key={event.id} className="bg-secondary/30 flex flex-col">
+              <Card key={event.id} className="bg-card/50 backdrop-blur-sm flex flex-col shadow-lg">
                 <CardHeader>
                   <CardTitle className="text-xl">{event.title}</CardTitle>
                   <div className="flex flex-col sm:flex-row sm:items-center text-sm text-muted-foreground pt-2 gap-x-4 gap-y-1">

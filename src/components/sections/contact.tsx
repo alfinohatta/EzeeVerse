@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from 'react';
+import * as React from 'react';
 import { useActionState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -24,7 +24,7 @@ type ContactFormValues = z.infer<typeof contactFormSchema>;
 
 export default function ContactSection() {
   const { toast } = useToast();
-  const [state, formAction] = useActionState(handleContactForm, null);
+  const [state, formAction, isPending] = useActionState(handleContactForm, null);
 
   const form = useForm<ContactFormValues>({
     resolver: zodResolver(contactFormSchema),
@@ -36,7 +36,7 @@ export default function ContactSection() {
     },
   });
 
-  useEffect(() => {
+  React.useEffect(() => {
     if (state?.type === 'success') {
       toast({
         title: 'Inquiry Sent!',
@@ -52,7 +52,6 @@ export default function ContactSection() {
     }
   }, [state, toast, form]);
 
-  const { formState } = form;
 
   return (
     <section id="contact" className="py-16 md:py-24">
@@ -68,14 +67,6 @@ export default function ContactSection() {
           <form
             action={formAction}
             className="mt-12 space-y-6"
-            onSubmit={form.handleSubmit(() => {
-                const formData = new FormData();
-                const data = form.getValues();
-                Object.keys(data).forEach(key => {
-                    formData.append(key, (data as any)[key]);
-                });
-                formAction(formData);
-            })}
           >
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <FormField
@@ -96,7 +87,7 @@ export default function ContactSection() {
                 name="email"
                 render={({ field }) => (
                   <FormItem>
-                    <FormLabel>Your Business Email</FormLabel>
+                    <FormLabel>Email Address</FormLabel>
                     <FormControl>
                       <Input placeholder="you@yourcompany.co.za" {...field} />
                     </FormControl>
@@ -135,8 +126,8 @@ export default function ContactSection() {
                 </FormItem>
               )}
             />
-            <Button type="submit" className="w-full" size="lg" disabled={formState.isSubmitting}>
-              {formState.isSubmitting && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
+            <Button type="submit" className="w-full" size="lg" disabled={isPending}>
+              {isPending && <Loader2 className="mr-2 h-4 w-4 animate-spin" />}
               Submit Inquiry
             </Button>
           </form>

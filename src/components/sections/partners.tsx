@@ -15,7 +15,7 @@ export default function PartnersSection() {
             <div className="text-2xl md:text-3xl font-extrabold tracking-widest text-foreground/60 transition-all duration-300 group-hover:text-primary group-hover:scale-110">
                 {partner.name}
             </div>
-            <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 w-64 p-4 bg-popover border rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-opacity duration-300 z-20">
+            <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-4 w-64 p-4 bg-popover border rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-opacity duration-300 z-20 backdrop-blur-sm">
                 <p className="text-sm text-popover-foreground">{partner.description}</p>
                 <div className="absolute -bottom-2 left-1/2 -translate-x-1/2 w-4 h-4 bg-popover transform rotate-45 border-b border-r"></div>
             </div>
@@ -25,7 +25,7 @@ export default function PartnersSection() {
   );
 
   return (
-    <section id="partners" className="py-16 md:py-24 bg-gradient-to-b from-background to-secondary">
+    <section id="partners" className="py-16 md:py-24 bg-gradient-to-b from-transparent to-secondary/50">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">An Ecosystem Built On Trust &amp; Innovation</h2>

@@ -24,7 +24,7 @@ const services = [
 
 export default function ServicesSection() {
   return (
-    <section id="services" className="py-16 md:py-24 bg-secondary">
+    <section id="services" className="py-16 md:py-24 bg-secondary/50">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">The Financial OS for Modern African Business</h2>
@@ -36,7 +36,7 @@ export default function ServicesSection() {
         <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((service) => {
             return (
-              <Card key={service.id} className="flex flex-col text-center items-center bg-background">
+              <Card key={service.id} className="flex flex-col text-center items-center bg-card/50 backdrop-blur-sm shadow-lg">
                 <CardHeader>
                     <div className="bg-primary/10 p-4 rounded-full">
                         <service.Icon className="h-8 w-8 text-primary" />

@@ -29,7 +29,7 @@ const faqs = [
 
 export default function FaqSection() {
   return (
-    <section id="faq" className="py-16 md:py-24 bg-secondary">
+    <section id="faq" className="py-16 md:py-24 bg-secondary/50">
       <div className="container max-w-4xl mx-auto">
         <div className="text-center">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">Frequently Asked Questions</h2>
@@ -37,7 +37,7 @@ export default function FaqSection() {
             Here are direct answers to the most common and important questions we receive from prospective merchants. If your query isn't here, our team is ready to provide a detailed response.
           </p>
         </div>
-        <Accordion type="single" collapsible className="w-full mt-12 bg-background p-4 rounded-lg">
+        <Accordion type="single" collapsible className="w-full mt-12 bg-background/50 p-4 rounded-lg backdrop-blur-sm shadow-lg">
           {faqs.map((faq, index) => (
             <AccordionItem key={index} value={`item-${index}`}>
               <AccordionTrigger className="text-lg text-left hover:no-underline">{faq.question}</AccordionTrigger>

@@ -10,7 +10,7 @@ export default function AboutSection() {
   ];
 
   return (
-    <section id="about" className="py-16 md:py-24 bg-background">
+    <section id="about" className="py-16 md:py-24 bg-transparent">
       <div className="container grid md:grid-cols-2 gap-12 items-center">
         <div>
           <h2 className="text-3xl md:text-4xl font-bold font-headline">From African Soil, For a Digital Globe</h2>
@@ -21,7 +21,7 @@ export default function AboutSection() {
             Our guiding philosophy is "complexity abstraction." We believe a merchant in Durban or a developer in Nairobi shouldn't need a PhD in cryptography to benefit from decentralized finance. Our mission is to build the secure, compliant, and hyper-efficient financial rails that connect African businesses to the burgeoning global digital economy. We're not just a payment processor; we're building a foundational layer for Africa's digital future, enabling businesses to reduce overhead, mitigate risk, and compete on a global stage.
           </p>
         </div>
-        <Card className="bg-secondary/50">
+        <Card className="bg-card/50 backdrop-blur-sm shadow-lg">
           <CardContent className="p-8">
             <h3 className="text-2xl font-semibold mb-6">Our Foundational Pillars</h3>
             <ul className="space-y-4">

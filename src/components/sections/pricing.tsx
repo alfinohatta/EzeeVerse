@@ -67,7 +67,7 @@ export default function PricingSection() {
   const [currency, setCurrency] = useState<'ZAR' | 'USD'>('ZAR');
 
   return (
-    <section id="pricing" className="py-16 md:py-24 bg-secondary">
+    <section id="pricing" className="py-16 md:py-24 bg-secondary/50">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">Simple, Transparent Pricing That Scales With You</h2>
@@ -77,7 +77,7 @@ export default function PricingSection() {
         </div>
 
         <div className="flex justify-center my-10">
-            <RadioGroup defaultValue="ZAR" onValueChange={(value) => setCurrency(value as 'ZAR' | 'USD')} className="flex items-center space-x-4 p-2 bg-background rounded-lg border">
+            <RadioGroup defaultValue="ZAR" onValueChange={(value) => setCurrency(value as 'ZAR' | 'USD')} className="flex items-center space-x-4 p-2 bg-background/50 rounded-lg border backdrop-blur-sm">
                 <div className="flex items-center space-x-2">
                     <RadioGroupItem value="ZAR" id="zar" />
                     <Label htmlFor="zar">ZAR Settlement</Label>
@@ -91,7 +91,7 @@ export default function PricingSection() {
 
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
-          <Card className="flex flex-col bg-background">
+          <Card className="flex flex-col bg-card/50 backdrop-blur-sm shadow-lg">
             <CardHeader>
               <CardTitle className="text-2xl">Standard Plan</CardTitle>
               <CardDescription>{pricingData[currency].standard.description}</CardDescription>
@@ -112,10 +112,10 @@ export default function PricingSection() {
               </ul>
             </CardContent>
             <CardFooter className="mt-4">
-              <Button className="w-full" size="lg">Start with Standard</Button>
+              <Button className="w-full shadow-lg shadow-primary/20" size="lg">Start with Standard</Button>
             </CardFooter>
           </Card>
-          <Card className="border-primary/80 border-2 flex flex-col relative shadow-primary/20 shadow-xl bg-background">
+          <Card className="border-primary/80 border-2 flex flex-col relative shadow-primary/20 shadow-xl bg-card/50 backdrop-blur-sm">
             <div className="absolute top-0 right-4 -mt-3 bg-primary text-primary-foreground px-3 py-1 text-sm font-semibold rounded-full">High Volume</div>
             <CardHeader>
               <CardTitle className="text-2xl">Enterprise Plan</CardTitle>
