@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useActionState } from 'react';
+import { useEffect } from 'react';
+import { useActionState } from 'react';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { z } from 'zod';
@@ -57,9 +58,9 @@ export default function ContactSection() {
     <section id="contact" className="py-16 md:py-24">
       <div className="container max-w-2xl mx-auto">
         <div className="text-center">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Get in Touch</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline">Let's Connect</h2>
           <p className="mt-4 text-lg text-foreground/80">
-            Ready to start accepting crypto? Have a question? We're here to help.
+            Whether you're ready to integrate, have a question about our enterprise solutions, or just want to learn more, our team is ready to help. Fill out the form below and we'll be in touch shortly.
           </p>
         </div>
 
@@ -127,7 +128,7 @@ export default function ContactSection() {
                   <FormLabel>Message</FormLabel>
                   <FormControl>
                     <Textarea
-                      placeholder="Tell us how we can help..."
+                      placeholder="Tell us about your business needs, volume, and any questions you have..."
                       className="min-h-[120px]"
                       {...field}
                     />

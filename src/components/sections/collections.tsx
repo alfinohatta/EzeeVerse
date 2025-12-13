@@ -13,9 +13,9 @@ export default function CollectionsSection() {
     <section id="collections" className="py-16 md:py-24 bg-secondary">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Broad Cryptocurrency Support</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline">Accept a Universe of Currencies</h2>
           <p className="mt-4 text-lg text-foreground/80">
-            We support the cryptocurrencies your customers use. Our platform handles multi-currency and stablecoin payments seamlessly.
+            Our platform supports the most popular and trusted digital assets, giving your customers the flexibility they demand. We are constantly expanding our support for new and emerging cryptocurrencies and stablecoins.
           </p>
         </div>
 
@@ -23,14 +23,14 @@ export default function CollectionsSection() {
           {supportedCurrencies.map(({ name, ticker, Icon }) => (
             <Card key={name} className="bg-background text-center p-6 transition-all hover:scale-105 hover:shadow-lg">
               <CardContent className="flex flex-col items-center justify-center p-0">
-                <Icon className="h-20 w-20 text-primary" />
+                <Icon className="h-20 w-20" />
                 <h3 className="mt-4 text-2xl font-semibold">{name}</h3>
                 <p className="text-muted-foreground">{ticker}</p>
               </CardContent>
             </Card>
           ))}
         </div>
-        <p className="text-center mt-8 text-muted-foreground">...and many more coming soon!</p>
+        <p className="text-center mt-8 text-muted-foreground">We also support Solana, USDC, and other popular assets. More coming soon!</p>
       </div>
     </section>
   );

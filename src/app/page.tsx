@@ -14,8 +14,8 @@ export default function Home() {
   return (
     <>
       <HeroSection />
-      <AboutSection />
       <ServicesSection />
+      <AboutSection />
       <CollectionsSection />
       <PricingSection />
       <TestimonialsSection />

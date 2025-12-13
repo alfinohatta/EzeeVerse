@@ -8,12 +8,48 @@ import { Label } from '@/components/ui/label';
 
 const pricingData = {
   ZAR: {
-    standard: { fee: "1.5%", features: ["All major cryptocurrencies", "Next-day ZAR settlement", "Online & ePOS", "Basic support"] },
-    enterprise: { fee: "Custom", features: ["Volume discounts", "Dedicated account manager", "API access & integration support", "24/7 premium support"] }
+    standard: { 
+      fee: "1.5%", 
+      features: [
+        "Up to R500,000 monthly volume",
+        "All major cryptocurrencies", 
+        "Next-day ZAR settlement", 
+        "Online & ePOS solutions", 
+        "Email & Telephonic Support"
+      ] 
+    },
+    enterprise: { 
+      fee: "Custom", 
+      features: [
+        "For volumes over R500,000/month",
+        "Dedicated Account Manager", 
+        "Custom API & Integration Support", 
+        "24/7 Premium Technical Support",
+        "Bespoke Treasury Management"
+      ] 
+    }
   },
   USD: {
-    standard: { fee: "1.0%", features: ["All major cryptocurrencies", "Next-day ZAR settlement", "Online & ePOS", "Basic support"] },
-    enterprise: { fee: "Custom", features: ["Volume discounts", "Dedicated account manager", "API access & integration support", "24/7 premium support"] }
+    standard: { 
+      fee: "1.0%", 
+      features: [
+        "Up to $30,000 monthly volume",
+        "All major cryptocurrencies", 
+        "Next-day USD settlement", 
+        "Online & ePOS solutions", 
+        "Standard Email Support"
+      ] 
+    },
+    enterprise: { 
+      fee: "Custom", 
+      features: [
+        "For volumes over $30,000/month",
+        "Dedicated Account Manager", 
+        "Custom API & Integration Support", 
+        "24/7 Premium Technical Support",
+        "Multi-currency Treasury Services"
+      ] 
+    }
   },
 };
 
@@ -26,7 +62,7 @@ export default function PricingSection() {
         <div className="text-center max-w-3xl mx-auto">
           <h2 className="text-3xl md:text-4xl font-bold font-headline">Simple, Transparent Pricing</h2>
           <p className="mt-4 text-lg text-foreground/80">
-            No hidden fees. No setup costs. Just a straightforward fee per transaction.
+            No setup fees, no monthly charges, no surprises. Just a straightforward fee on successful transactions, designed to scale with your business.
           </p>
         </div>
 
@@ -34,11 +70,11 @@ export default function PricingSection() {
             <RadioGroup defaultValue="ZAR" onValueChange={(value) => setCurrency(value as 'ZAR' | 'USD')} className="flex items-center space-x-4">
                 <div className="flex items-center space-x-2">
                     <RadioGroupItem value="ZAR" id="zar" />
-                    <Label htmlFor="zar">ZAR</Label>
+                    <Label htmlFor="zar">ZAR Settlement</Label>
                 </div>
                 <div className="flex items-center space-x-2">
                     <RadioGroupItem value="USD" id="usd" />
-                    <Label htmlFor="usd">USD</Label>
+                    <Label htmlFor="usd">USD Settlement</Label>
                 </div>
             </RadioGroup>
         </div>
@@ -48,7 +84,7 @@ export default function PricingSection() {
           <Card className="flex flex-col">
             <CardHeader>
               <CardTitle>Standard</CardTitle>
-              <CardDescription>For most businesses and startups.</CardDescription>
+              <CardDescription>Perfect for startups, SMEs, and online stores getting started with crypto.</CardDescription>
             </CardHeader>
             <CardContent className="flex-grow">
               <div className="text-5xl font-extrabold mb-4">{pricingData[currency].standard.fee}</div>
@@ -63,18 +99,18 @@ export default function PricingSection() {
               </ul>
             </CardContent>
             <CardFooter>
-              <Button className="w-full" size="lg">Get Started</Button>
+              <Button className="w-full" size="lg">Start Integration</Button>
             </CardFooter>
           </Card>
           <Card className="border-primary border-2 flex flex-col relative shadow-primary/20 shadow-lg">
-            <div className="absolute top-0 right-4 -mt-3 bg-primary text-primary-foreground px-3 py-1 text-sm font-semibold rounded-full">Most Popular</div>
+            <div className="absolute top-0 right-4 -mt-3 bg-primary text-primary-foreground px-3 py-1 text-sm font-semibold rounded-full">Volume Pricing</div>
             <CardHeader>
               <CardTitle>Enterprise</CardTitle>
-              <CardDescription>For high-volume merchants and platforms.</CardDescription>
+              <CardDescription>Tailored solutions for high-volume merchants and platforms requiring bespoke services.</CardDescription>
             </CardHeader>
             <CardContent className="flex-grow">
               <div className="text-5xl font-extrabold mb-4">{pricingData[currency].enterprise.fee}</div>
-              <p className="text-muted-foreground mb-6">Tailored to your needs</p>
+              <p className="text-muted-foreground mb-6">Tailored to your volume and needs</p>
               <ul className="space-y-3">
                 {pricingData[currency].enterprise.features.map(feat => (
                   <li key={feat} className="flex items-center">

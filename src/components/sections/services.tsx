@@ -1,23 +1,23 @@
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { ArrowRight, ShoppingCart, Monitor, Banknote } from "lucide-react";
 
 const services = [
   {
     id: "service-pos",
-    title: "In-Store ePOS",
-    description: "Our state-of-the-art electronic Point-of-Sale (ePOS) platform allows your physical store to accept a wide range of cryptocurrencies and stablecoins as easily as a credit card.",
+    title: "In-Store ePOS System",
+    description: "Our state-of-the-art electronic Point-of-Sale (ePOS) platform allows your physical retail store to accept crypto as easily as a credit card. QR-code based, fast, and intuitive for cashiers and customers alike.",
     Icon: ShoppingCart,
   },
   {
     id: "service-online",
-    title: "Online Checkout",
-    description: "Integrate our robust payment gateway into your website or app. Offer your online customers a secure and seamless way to pay with their preferred digital assets.",
+    title: "E-Commerce Gateway",
+    description: "Integrate our robust payment gateway into your website or app with simple plugins for Shopify, WooCommerce, and more, or use our comprehensive API for a custom checkout experience.",
     Icon: Monitor,
   },
   {
     id: "service-settlement",
-    title: "Stablecoin-to-Fiat Settlement",
-    description: "Mitigate volatility risk with automatic conversion of stablecoins to your local fiat currency (e.g., ZAR), with funds settled to your bank account the next business day.",
+    title: "Guaranteed Fiat Settlement",
+    description: "Eliminate volatility risk completely. We instantly convert crypto and stablecoin payments to your local fiat currency (ZAR), with funds guaranteed and settled to your bank account the next business day.",
     Icon: Banknote,
   },
 ];
@@ -27,9 +27,9 @@ export default function ServicesSection() {
     <section id="services" className="py-16 md:py-24">
       <div className="container">
         <div className="text-center max-w-3xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold font-headline">Our Core Services</h2>
+          <h2 className="text-3xl md:text-4xl font-bold font-headline">A Unified Platform for Digital Commerce</h2>
           <p className="mt-4 text-lg text-foreground/80">
-            A complete suite of tools to bring your business into the future of finance.
+            From checkout to settlement, we provide a complete suite of tools to bring your business into the future of finance, securely and efficiently.
           </p>
         </div>
 
@@ -44,11 +44,11 @@ export default function ServicesSection() {
                 </CardHeader>
                 <CardContent className="flex-grow">
                   <CardTitle className="mb-2">{service.title}</CardTitle>
-                  <p className="text-muted-foreground">{service.description}</p>
+                  <CardDescription className="text-muted-foreground">{service.description}</CardDescription>
                 </CardContent>
                 <div className="p-6 pt-0">
-                   <a href="#contact" className="font-semibold text-primary hover:underline flex items-center">
-                    Learn More <ArrowRight className="ml-2 h-4 w-4" />
+                   <a href="#contact" className="font-semibold text-primary hover:underline flex items-center justify-center">
+                    Request a Demo <ArrowRight className="ml-2 h-4 w-4" />
                    </a>
                 </div>
               </Card>

@@ -6,7 +6,7 @@ import Footer from '@/components/layout/footer';
 import { cn } from '@/lib/utils';
 
 export const metadata: Metadata = {
-  title: 'EzeeVerse',
+  title: 'EzeeVerse | Crypto Payments for Africa',
   description: 'Ezeebit is a South-African crypto payment infrastructure and e-POS platform allowing merchants to accept cryptocurrency and stablecoin payments seamlessly.',
 };
 

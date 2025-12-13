@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -9,9 +9,9 @@ import { cn } from '@/lib/utils';
 
 const navItems = [
   { href: '#home', label: 'Home' },
-  { href: '#about', label: 'About' },
   { href: '#services', label: 'Services' },
-  { href: '#collections', label: 'Collections' },
+  { href: '#about', label: 'About' },
+  { href: '#collections', label: 'Assets' },
   { href: '#pricing', label: 'Pricing' },
   { href: '#testimonials', label: 'Testimonials' },
   { href: '#partners', label: 'Partners' },
@@ -23,6 +23,26 @@ const navItems = [
 
 export default function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [activeSection, setActiveSection] = useState('home');
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            setActiveSection(entry.target.id);
+          }
+        });
+      },
+      { rootMargin: '-30% 0px -70% 0px' }
+    );
+
+    document.querySelectorAll('section').forEach((section) => {
+      observer.observe(section);
+    });
+
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -38,7 +58,10 @@ export default function Header() {
             <Link
               key={item.href}
               href={item.href}
-              className="transition-colors hover:text-primary"
+              className={cn(
+                "transition-colors hover:text-primary",
+                `#${activeSection}` === item.href ? 'text-primary' : ''
+              )}
             >
               {item.label}
             </Link>
@@ -63,7 +86,10 @@ export default function Header() {
                     <Link
                       key={item.href}
                       href={item.href}
-                      className="text-lg font-medium transition-colors hover:text-primary"
+                      className={cn(
+                        "text-lg font-medium transition-colors hover:text-primary",
+                         `#${activeSection}` === item.href ? 'text-primary' : ''
+                      )}
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       {item.label}
